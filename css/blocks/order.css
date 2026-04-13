@@ -1,0 +1,91 @@
+.order__heading {
+    font-weight: 600;
+    line-height: 1.2em;
+    text-align: center;
+    font-size: 44px;
+    letter-spacing: normal;
+    margin: 0 0 40px 0;
+}
+
+.order__order-sim-wrap {
+    background-color: #FFFFFF;
+    padding: 74px 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 24px 0px #2023341A;
+    width: 100%;
+    margin: 0 auto 28px;
+}
+
+.order__order-sim-list {
+    position: relative;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    counter-reset: count 0;
+}
+
+.order__order-sim-item {
+    font-weight: 700;
+    counter-increment: count;
+    position: relative;
+}
+
+.order__order-sim-item-text {
+    font-size: 14px;
+    line-height: 1.15;
+    color: #858385;
+}
+
+.order__order-sim-item--accent .order__order-sim-item-text {
+    color: #343033;
+}
+
+.order__order-sim-item--accent .order__order-sim-item-text::before {
+    background-color: #239DD6;
+    color: #FFFFFF;
+}
+
+.order__order-sim-item-text::before {
+    content: "Шаг " counter(count);
+    background-color: #F0F0F0;
+    padding: 4px;
+    text-align: center;
+    min-width: 70px;
+    border-radius: 60px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -34px;
+}
+
+.order__order-sim-item-text::after {
+    content: "";
+    border-bottom: 2px solid #F0F0F0;
+    width: 86px;
+    position: absolute;
+    right: -110px;
+    top: -14px;
+}
+
+.order__order-sim-item:last-child .order__order-sim-item-text::after {
+    border: none;
+}
+
+.order__policy {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.2;
+    color: #858385;
+    margin: 0;
+}
+
+.order__link {
+    color: #239DD6;
+    text-decoration: underline;
+}
+
+.order__link:hover {
+    color: #9D1881;
+}

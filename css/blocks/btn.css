@@ -1,0 +1,49 @@
+.btn {
+    border: none;
+    padding: 18px;
+    width: 100%;
+    border-radius: 16px;
+    background: linear-gradient(270deg, #537CCB 0%, #13AED7 100%);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    cursor: pointer;
+    margin: 0;
+}
+
+.btn--gradient {
+    background: linear-gradient(270deg, #9548BD 0%, #547CCB 100%);
+}
+
+.btn--gradient-2 {
+    background: linear-gradient(270deg, #D812AE 0%, #9548BD 100%);
+}
+
+.btn:hover {
+    background: #537CCB;
+}
+
+.btn:focus-visible {
+    background: #537CCB;
+    outline: none;
+}
+
+.btn--gradient:hover {
+    background: #9548BD;
+}
+
+.btn--gradient:focus-visible {
+    background: #9548BD;
+    outline: none;
+}
+
+.btn--gradient-2:hover {
+    background: #D812AE;
+}
+
+.btn--gradient-2:focus-visible {
+    background: #D812AE;
+    outline: none;
+}

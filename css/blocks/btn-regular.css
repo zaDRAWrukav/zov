@@ -1,0 +1,28 @@
+.btn-regular {
+    border: none;
+    background: #239DD6;
+    border-radius: 60px;
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.15;
+    color: #FFFFFF;
+    cursor: pointer;
+    width: 100%;
+    height: 40px;
+}
+
+.btn-regular[disabled] {
+    background: #F0F0F0;
+    color: #858385;
+    cursor: auto;
+}
+
+.btn-regular:hover {
+    background: #9D1881;
+}
+
+.btn-regular:focus-visible {
+    background: #771061;
+    outline: none;
+}

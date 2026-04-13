@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="stylesheet" href="css/normalize.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Выбор тарифов - Газпромбанк Мобайл</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <a class="header__logo-link" href="#" aria-label="Перейти на главную страницу Газпромбанк Мобайл">
+          <svg class="header__logo-image" width="198" height="50" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#logo-gazprombank-mobile"></use>
+          </svg>
+        </a>
+        <button class="header__button" type="button" aria-label="Открыть меню">
+          <svg class="header__logo-image" width="48" height="16" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- Выбор тарифа -->
+    <section class="tariffs">
+      <div class="container">
+        <h1 class="tariffs__title visually-hidden">
+          Выберите подходящий тариф и закажите sim-карту
+        </h1>
+        <div class="tariffs__wrap">
+          <h2 class="tariffs__heading">Тарифы <span>#Разумныйвыбор</span></h2>
+          <div class="tariffs__cards-wrap">
+            <div class="card">
+              <h3 class="card__title">Пробуй</h3>
+              <div class="sticker visually-hidden">
+                <span class="sticker__text">Хит продаж</span>
+              </div>
+              <div class="card__gb-min-sms-wrap">
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">5</span>
+                  <span class="card__gb-min-sms-name">ГБ</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">400</span>
+                  <span class="card__gb-min-sms-name">мин</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">50</span>
+                  <span class="card__gb-min-sms-name">sms</span>
+                </div>
+              </div>
+              <ul class="card__advantages-list">
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Безлимит внутри сети</p>
+                </li>
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Мессенджеры без ограничений
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--transfer">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="23" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-transfer"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Перенос остатков sms&nbsp;, минут и&nbsp;Гб
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--add">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="19" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-add"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Доп. пакеты услуг</p>
+                </li>
+              </ul>
+              <a class="card__link" href="#">
+                <span class="card__link-text">Подробнее о&nbsp;тарифе</span>
+                <svg class="card__icon" width="5" height="10">
+                  <use xlink:href="images/sprite.svg#icon-link"></use>
+                </svg>
+              </a>
+              <form class="payment-form" action="#" method="post">
+                <fieldset class="payment-form__group">
+                  <legend class="payment-form__group-name visually-hidden">
+                    Выбор тарифа
+                  </legend>
+                  <div class="payment-form__inner">
+                    <div class="custom-radio-payment custom-radio-payment--changed-order">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-try-1-month"
+                        value="tarrif-try-1-month" name="payment-tarrif" checked />
+                      <label class="custom-radio-payment__label" for="tarrif-try-1-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">200&nbsp;₽<span
+                              class="custom-radio-payment__title-accent">/ месяц</span></span>
+                          <span class="custom-radio-payment__price">400&nbsp;₽<span
+                              class="custom-radio-payment__price-accent">
+                              в&nbsp;месяц без трат</span></span>
+                          <span class="custom-radio-payment__note">по&nbsp;карте Газпромбанка<span
+                              class="custom-radio-payment__note-accent"></span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-try-6-month"
+                        value="tarrif-try-6-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-try-6-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;6&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">1080&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">1320&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-try-12-month"
+                        value="tarrif-try-12-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-try-12-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;12&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">1680&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">3120&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                </fieldset>
+              </form>
+              <button class="btn" type="button">Заказать SIM-карту</button>
+            </div>
+            <div class="card">
+              <h3 class="card__title">Действуй</h3>
+              <div class="sticker">
+                <span class="sticker__text">Хит продаж</span>
+              </div>
+              <div class="card__gb-min-sms-wrap">
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">20</span>
+                  <span class="card__gb-min-sms-name">ГБ</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">600</span>
+                  <span class="card__gb-min-sms-name">мин</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">50</span>
+                  <span class="card__gb-min-sms-name">sms</span>
+                </div>
+              </div>
+              <ul class="card__advantages-list">
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Безлимит внутри сети</p>
+                </li>
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Мессенджеры без ограничений
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--transfer">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="23" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-transfer"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Перенос остатков sms&nbsp;, минут и&nbsp;Гб
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--add">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="19" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-add"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Доп. пакеты услуг</p>
+                </li>
+              </ul>
+              <a class="card__link" href="#">
+                <span class="card__link-text">Подробнее о&nbsp;тарифе</span>
+                <svg class="card__icon" width="5" height="10">
+                  <use xlink:href="images/sprite.svg#icon-link"></use>
+                </svg>
+              </a>
+              <form class="payment-form" action="#" method="post">
+                <fieldset class="payment-form__group">
+                  <legend class="payment-form__group-name visually-hidden">
+                    Выбор тарифа
+                  </legend>
+                  <div class="payment-form__inner">
+                    <div class="custom-radio-payment custom-radio-payment--changed-order">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-go-1-month"
+                        value="tarrif-go-1-month" name="payment-tarrif" checked />
+                      <label class="custom-radio-payment__label" for="tarrif-go-1-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">300&nbsp;₽<span
+                              class="custom-radio-payment__title-accent">/ месяц</span></span>
+                          <span class="custom-radio-payment__price">600&nbsp;₽<span
+                              class="custom-radio-payment__price-accent">
+                              в&nbsp;месяц без трат</span></span>
+                          <span class="custom-radio-payment__note">по&nbsp;карте Газпромбанка<span
+                              class="custom-radio-payment__note-accent"></span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-go-6-month"
+                        value="tarrif-go-6-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-go-6-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;6&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">1620&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">1980&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-go-12-month"
+                        value="tarrif-go-12-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-go-12-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;12&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">2520&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">4680&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                </fieldset>
+              </form>
+              <button class="btn btn--gradient" type="button">
+                Заказать SIM-карту
+              </button>
+            </div>
+            <div class="card">
+              <h3 class="card__title">Побеждай</h3>
+              <div class="sticker visually-hidden">
+                <span class="sticker__text">Хит продаж</span>
+              </div>
+              <div class="card__gb-min-sms-wrap">
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">40</span>
+                  <span class="card__gb-min-sms-name">ГБ</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">1000</span>
+                  <span class="card__gb-min-sms-name">мин</span>
+                </div>
+                <div class="card__gb-min-sms-block">
+                  <span class="card__gb-min-sms-volume">50</span>
+                  <span class="card__gb-min-sms-name">sms</span>
+                </div>
+              </div>
+              <ul class="card__advantages-list">
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Безлимит внутри сети</p>
+                </li>
+                <li class="card__advantages-item">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="21" height="11" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-unlimited"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Мессенджеры без ограничений
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--transfer">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="23" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-transfer"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">
+                    Перенос остатков sms&nbsp;, минут и&nbsp;Гб
+                  </p>
+                </li>
+                <li class="card__advantages-item card__advantages-item--add">
+                  <span class="card__icon-wrap">
+                    <svg class="card__icon" width="19" height="19" aria-hidden="true">
+                      <use xlink:href="images/sprite.svg#icon-advantages-add"></use>
+                    </svg>
+                  </span>
+                  <p class="card__advantages-text">Доп. пакеты услуг</p>
+                </li>
+              </ul>
+              <a class="card__link" href="#">
+                <span class="card__link-text">Подробнее о&nbsp;тарифе</span>
+                <svg class="card__icon" width="5" height="10">
+                  <use xlink:href="images/sprite.svg#icon-link"></use>
+                </svg>
+              </a>
+              <form class="payment-form" action="#" method="post">
+                <fieldset class="payment-form__group">
+                  <legend class="payment-form__group-name visually-hidden">
+                    Выбор тарифа
+                  </legend>
+                  <div class="payment-form__inner">
+                    <div class="custom-radio-payment custom-radio-payment--changed-order">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-win-1-month"
+                        value="tarrif-win-1-month" name="payment-tarrif" checked />
+                      <label class="custom-radio-payment__label" for="tarrif-win-1-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">450&nbsp;₽<span
+                              class="custom-radio-payment__title-accent">/ месяц</span></span>
+                          <span class="custom-radio-payment__price">900&nbsp;₽<span
+                              class="custom-radio-payment__price-accent">
+                              в&nbsp;месяц без трат</span></span>
+                          <span class="custom-radio-payment__note">по&nbsp;карте Газпромбанка<span
+                              class="custom-radio-payment__note-accent"></span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-win-6-month"
+                        value="tarrif-win-6-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-win-6-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;6&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">2430&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">2970&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="custom-radio-payment">
+                      <input class="custom-radio-payment__field visually-hidden" type="radio" id="tarrif-win-12-month"
+                        value="tarrif-win-12-month" name="payment-tarrif" />
+                      <label class="custom-radio-payment__label" for="tarrif-win-12-month">
+                        <span class="custom-radio-payment__text-wrap">
+                          <span class="custom-radio-payment__title">Предоплата за&nbsp;12&nbsp;месяцев<span
+                              class="custom-radio-payment__title-accent"></span></span>
+                          <span class="custom-radio-payment__price">3780&nbsp;₽<span
+                              class="custom-radio-payment__price-accent"></span></span>
+                          <span class="custom-radio-payment__note">Экономия
+                            <span class="custom-radio-payment__note-accent">7020&nbsp;₽</span></span>
+                        </span>
+                        <span class="custom-radio-payment__icon-wrap">
+                          <svg class="custom-radio-payment__icon" width="12" height="9">
+                            <use xlink:href="images/sprite.svg#icon-check"></use>
+                          </svg>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                </fieldset>
+              </form>
+              <button class="btn btn--gradient-2" type="button">
+                Заказать SIM-карту
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="order">
+      <div class="container container--xs">
+        <h2 class="order__heading">Заказать SIM-карту Газпромбанк Мобайл</h2>
+        <div class="order__order-sim-wrap">
+          <ol class="steps order__order-sim-list">
+            <li class="order__order-sim-item order__order-sim-item--accent">
+              <span class="order__order-sim-item-text">Заказ SIM-карты</span>
+            </li>
+            <li class="order__order-sim-item">
+              <span class="order__order-sim-item-text">Подтверждение</span>
+            </li>
+            <li class="order__order-sim-item">
+              <span class="order__order-sim-item-text">Выбор тарифа</span>
+            </li>
+            <li class="order__order-sim-item">
+              <span class="order__order-sim-item-text">Доставка</span>
+            </li>
+          </ol>
+          <form class="order-form" action="#" method="post">
+            <!-- Выбрать тип сим-карты -->
+            <div class="order-form__group">
+              <div class="order-form__inner-radio">
+                <span class="order-form__inner-radio-name">Выберите тип SIM-карты</span>
+                <div class="custom-radio">
+                  <input class="custom-radio__field visually-hidden" type="radio" id="plastic" name="type-of-sim"
+                    value="plastic-sim" checked />
+                  <label class="custom-radio__label" for="plastic">Пластиковая
+                    <span class="custom-radio__icon-wrap">
+                      <svg class="custom-radio__icon" width="12" height="9">
+                        <use xlink:href="images/sprite.svg#icon-check"></use>
+                      </svg>
+                    </span>
+                  </label>
+                </div>
+                <div class="custom-radio">
+                  <input class="custom-radio__field visually-hidden" type="radio" id="esim" name="type-of-sim"
+                    value="e-sim" />
+                  <label class="custom-radio__label" for="esim">eSIM
+                    <span class="custom-radio__icon-wrap">
+                      <svg class="custom-radio__icon" width="12" height="9">
+                        <use xlink:href="images/sprite.svg#icon-check"></use>
+                      </svg>
+                    </span>
+                  </label>
+                </div>
+              </div>
+              <div class="custom-input custom-input--error">
+                <input class="custom-input__field" type="text" name="customer-surname" id="customer-surname"
+                  placeholder="Иванов Иван Иванович" />
+                <label class="custom-input__label" for="customer-surname">ФИО*</label>
+                <span class="custom-input__error">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" type="tel" name="customer-tel" id="customer-tel"
+                  placeholder="+7 (9__) ___-__-__" />
+                <label class="custom-input__label" for="customer-tel">Контактный номер*</label>
+                <span class="custom-input__error">Некорректное значение</span>
+              </div>
+              <div class="custom-input">
+                <input class="custom-input__field" type="email" name="customer-email" id="customer-email"
+                  placeholder="ivan@email.ru" />
+                <label class="custom-input__label" for="customer-email">Электронная почта</label>
+                <span class="custom-input__error">Некорректное значение</span>
+              </div>
+            </div>
+            <div class="order-form__wrap">
+              <div class="order-form__checkbox-wrap">
+                <div class="custom-checkbox custom-checkbox--accent">
+                  <input class="custom-checkbox__field visually-hidden" type="checkbox" name="promo" id="promo" />
+                  <label class="custom-checkbox__label" for="promo">
+                    <p class="custom-checkbox__text">
+                      Перенести номер и&nbsp;получать +5&nbsp;ГБ ежемесячно
+                    </p>
+                    <span class="custom-checkbox__icon-wrap">
+                      <svg class="custom-checkbox__icon" width="12" height="9">
+                        <use xlink:href="images/sprite.svg#icon-check"></use>
+                      </svg>
+                    </span>
+                  </label>
+                  <button class="btn-circle">
+                    <svg class="custom-checkbox__icon" width="3" height="8">
+                      <use xlink:href="images/sprite.svg#icon-info"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div class="custom-checkbox">
+                  <input class="custom-checkbox__field visually-hidden" type="checkbox" name="customer-agree"
+                    id="customer-agree" checked />
+                  <label class="custom-checkbox__label" for="customer-agree">
+                    <p class="custom-checkbox__text">
+                      Согласен с&nbsp;<a class="custom-checkbox__link" href="#">Правилами заказа и&nbsp;доставки
+                        SIM-карт</a>, на обработку&nbsp;в&nbsp;соответствии с&nbsp;ними моих
+                      персональных данных&nbsp;и&nbsp;получение рекламы.
+                    </p>
+                    <span class="custom-checkbox__icon-wrap">
+                      <svg class="custom-checkbox__icon" width="12" height="9">
+                        <use xlink:href="images/sprite.svg#icon-check"></use>
+                      </svg>
+                    </span>
+                  </label>
+                  <button class="btn-circle">
+                    <svg class="custom-checkbox__icon" width="3" height="8">
+                      <use xlink:href="images/sprite.svg#icon-info"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <button class="btn-regular">Продолжить</button>
+            </div>
+          </form>
+        </div>
+        <p class="order__policy">Этот сайт защищен reCAPTCHA, и к нему применяются <a href="#"
+            class="order__link">Политика конфиденциальности Google</a>
+          и
+          <a href="#" class="order__link">Условия предоставления услуг</a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__wrapper">
+          <a class="footer__logo-link" href="#" aria-label="Перейти на главную страницу Газпромбанк Мобайл">
+            <svg class="footer__logo-image" width="198" height="50" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#logo-gazprombank-mobile"></use>
+            </svg>
+          </a>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Тарифы </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Оплата </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Акции </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Поездки </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Карта покрытия </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Офисы </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#"> Новости </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__copyright">
+            <p class="footer__copyright-text">
+              &copy;&nbsp;2024 Газпромбанк Мобайл <br />
+              ООО &laquo;НМК&raquo;, ОГРН 1207700160590, лицензия
+              Роскомнадзора &#8470;&nbsp;183555, 6+ г. Москва, ул.
+              Новочеремушкинская, д.&nbsp;63, эт.&nbsp;1, пом. VI,
+              ком.&nbsp;89
+            </p>
+            <p class="footer__copyright-info">
+              Информация от&nbsp;18.02.2024
+            </p>
+          </div>
+          <ul class="footer__phones">
+            <li class="footer__phones-item">
+              <p class="footer__phones-text footer__phones-text--size-small">
+                Для абонентов Газпромбанк Мобайл
+              </p>
+              <a class="footer__phones-link" href="tel:0801"> 0801 </a>
+            </li>
+            <li class="footer__phones-item">
+              <p class="footer__phones-text">
+                Из&nbsp;роуминга и&nbsp;для других операторов сотовой связи
+              </p>
+              <a class="footer__phones-link" href="tel:74955396747">
+                +7&nbsp;495 539-67-47
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

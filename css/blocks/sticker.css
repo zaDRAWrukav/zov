@@ -1,0 +1,19 @@
+.sticker {
+    position: absolute;
+    right: 48px;
+    top: 39px;
+    border: none;
+    border-radius: 60px;
+    background: linear-gradient(90deg, #537CCB 0%, #9648BD 100%);
+    padding: 6px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.sticker__text {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+}

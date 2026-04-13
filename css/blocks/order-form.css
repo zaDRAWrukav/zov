@@ -1,0 +1,44 @@
+.order-form__group {
+    border: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px 20px;
+    align-items: center;
+}
+
+.order-form__group-name {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.15;
+    color: #858385;
+    margin: 0 0 20px 0;
+}
+
+.order-form__inner-radio {
+    display: flex;
+    gap: 28px;
+    position: relative;
+}
+
+.order-form__inner-radio-name {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.15;
+    color: #858385;
+    position: absolute;
+    left: 0;
+    top: -39px;
+}
+
+.order-form__wrap {
+    display: grid;
+    grid-template-columns: 1fr 131px;
+    align-items: end;
+}
+
+.order-form__checkbox-wrap {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,137 @@
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E4E8;
+    border-radius: 28px;
+    min-height: 900px;
+    padding: 36px 32px 24px;
+    position: relative;
+}
+
+.card__title {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1.2em;
+    margin: 0 0 35px 0;
+    display: block;
+}
+
+.card__gb-min-sms-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0 0 23px 0;
+}
+
+.card__gb-min-sms-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.card__gb-min-sms-block:first-child {
+    position: relative;
+    padding-right: 45px;
+}
+
+.card__gb-min-sms-block:first-child:after {
+    content: "";
+    width: 2px;
+    height: 34px;
+    background-color: #999899;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.card__gb-min-sms-block:last-child {
+    position: relative;
+    padding-left: 45px;
+}
+
+.card__gb-min-sms-block:last-child:after {
+    content: "";
+    width: 2px;
+    height: 34px;
+    background-color: #999899;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.card__gb-min-sms-volume {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.2em;
+    text-align: center;
+}
+
+.card__gb-min-sms-name {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.3em;
+    text-align: center;
+}
+
+.card__advantages-list {
+    list-style: none;
+    margin: 0 0 12px 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card__advantages-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card__advantages-text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.3;
+    margin: 0;
+    max-width: 156px;
+}
+
+.card__icon-wrap {
+    width: 40px;
+    height: 40px;
+    background-color: #F3F4F7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card__icon {
+    color: #259DD6;
+    display: block;
+}
+
+.card__advantages-item--transfer .card__icon {
+    color: #9548BD;
+}
+
+.card__advantages-item--add .card__icon {
+    color: #D713AD;
+}
+
+.card__link {
+    color: #259DD6;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 115%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 28px;
+    width: 158px;
+}
+
+.card__link:hover {
+    color: #9D1881;
+}
+
+.card__link:hover .card__icon {
+    color: #9D1881;
+}

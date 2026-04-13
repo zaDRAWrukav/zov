@@ -1,0 +1,30 @@
+.tariffs__title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 1.2em;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin: 0 0 60px 0;
+    text-align: center;
+}
+
+.tariffs__heading {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 1.2em;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin: 0 0 60px 0;
+    text-align: center;
+}
+
+.tariffs__heading span {
+    color: #259DD6;
+}
+
+.tariffs__cards-wrap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0 0 100px 0;
+}
